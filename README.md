@@ -1,4 +1,8 @@
+![](https://komarev.com/ghpvc/?username=Swoad-11&color=blueviolet)
+
 ## Hi, I'm Toufiq 👋
+
+I build React frontends and WordPress sites. My current focus is connecting technical expertise with business growth and client acquisition.
 
 🌐 **Portfolio:** [toufiq11.vercel.app](https://toufiq11.vercel.app/)
 
@@ -25,9 +29,6 @@
 <img alt="PHP" src="https://img.shields.io/badge/-php-615fff?style=flat&logo=php&logoColor=white" />
 </div>
 
-<br />
-<br />
-
 ### Tools:
 <div align="left">
 <img alt="Visual Studio Code" src="http://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual%20studio%20code&logoColor=white" />
@@ -39,9 +40,9 @@
 <img alt="Illustrator" src="https://img.shields.io/badge/-Illustrator-FF8C00?style=flat&logo=adobeillustrator&logoColor=800000" />
 </div>
 
+<br>
+
 ### Connect
 <a href="https://www.linkedin.com/in/swoad/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:toufiq11swoad@gmail.com"><img src="https://img.shields.io/badge/Email-c14438?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://twitter.com/T11Swoad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
 
-![](https://komarev.com/ghpvc/?username=Swoad-11&color=blueviolet)
